@@ -1,0 +1,7 @@
+PORT=<PORT>
+
+DB_HOST=<server-name>
+DB_PORT=<server-port>
+DB_USERNAME=<db-user>
+DB_PASSWORD=<db-password>
+DB_DATABASE=<db-name>
